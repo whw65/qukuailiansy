@@ -53,7 +53,7 @@ try {
     "---p2p类具有broadcastLatest方法：",
     typeof p2p.broadcastLatest === "function",
   );
-  console.log("广播方法在\n");
+  console.log("广播方在\n");
 
   // 测试5：区块链同步初步测试
   console.log("5. 测试区块链同步方法完整性：");
